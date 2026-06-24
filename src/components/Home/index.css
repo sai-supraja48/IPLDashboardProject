@@ -1,0 +1,35 @@
+/* Write your CSS here */
+
+.home-container {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(to bottom, #1e293b, #0f172a);
+}
+
+.ipl-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.ipl-logo {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.teams-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
